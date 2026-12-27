@@ -1,0 +1,47 @@
+@page
+@model DastModel
+@{
+    ViewData["Title"] = "DAST";
+}
+
+<h1>DAST</h1>
+<p class="lead">Dynamic Application Security Testing</p>
+<p>Test a running web application from the outside to discover vulnerabilities that are exposed by HTTP traffic and application behavior.</p>
+
+<h2 class="h4 mt-4">Common findings</h2>
+<ul>
+    <li>Authentication flaws</li>
+    <li>Cross-site scripting</li>
+    <li>Security header misconfiguration</li>
+    <li>Insecure server responses</li>
+</ul>
+
+<h2 class="h4 mt-4">Sample tools</h2>
+<div class="table-responsive">
+    <table class="table table-striped align-middle">
+        <thead>
+            <tr>
+                <th scope="col">Tool</th>
+                <th scope="col">Details</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td><strong>OWASP ZAP</strong></td>
+                <td>Open-source web application scanner for automated and manual security testing of HTTP endpoints.</td>
+            </tr>
+            <tr>
+                <td><strong>Burp Suite</strong></td>
+                <td>Web security testing platform with proxying, crawling, scanning, and manual analysis capabilities.</td>
+            </tr>
+            <tr>
+                <td><strong>Nuclei</strong></td>
+                <td>Template-based scanner for fast, configurable detection of vulnerabilities and exposed services.</td>
+            </tr>
+            <tr>
+                <td><strong>Acunetix</strong></td>
+                <td>Commercial DAST scanner for discovering web vulnerabilities with remediation and CI/CD workflows.</td>
+            </tr>
+        </tbody>
+    </table>
+</div>

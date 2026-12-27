@@ -5,6 +5,36 @@
 }
 
 <div class="text-center">
-    <h1 class="display-4">Welcome</h1>
-    <p>Learn about <a href="https://learn.microsoft.com/aspnet/core">building Web apps with ASP.NET Core</a>.</p>
+    <h1 class="display-4">Scanner tools</h1>
+    <p class="lead">Explore application security testing across source code, dependencies, and running applications.</p>
+</div>
+
+<div class="row row-cols-1 row-cols-md-3 g-4 mt-2">
+    <div class="col">
+        <div class="card h-100">
+            <div class="card-body">
+                <h2 class="card-title h4">SAST</h2>
+                <p class="card-text">Static Application Security Testing analyzes source code for vulnerabilities.</p>
+                <a asp-page="/Sast" class="btn btn-primary">Open SAST</a>
+            </div>
+        </div>
+    </div>
+    <div class="col">
+        <div class="card h-100">
+            <div class="card-body">
+                <h2 class="card-title h4">SCA</h2>
+                <p class="card-text">Software Composition Analysis identifies risks in third-party components.</p>
+                <a asp-page="/Sca" class="btn btn-primary">Open SCA</a>
+            </div>
+        </div>
+    </div>
+    <div class="col">
+        <div class="card h-100">
+            <div class="card-body">
+                <h2 class="card-title h4">DAST</h2>
+                <p class="card-text">Dynamic Application Security Testing tests a running application for vulnerabilities.</p>
+                <a asp-page="/Dast" class="btn btn-primary">Open DAST</a>
+            </div>
+        </div>
+    </div>
 </div>

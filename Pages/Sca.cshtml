@@ -1,0 +1,47 @@
+@page
+@model ScaModel
+@{
+    ViewData["Title"] = "SCA";
+}
+
+<h1>SCA</h1>
+<p class="lead">Software Composition Analysis</p>
+<p>Inventory third-party libraries and dependencies and identify known vulnerabilities, license risks, and outdated packages.</p>
+
+<h2 class="h4 mt-4">Common findings</h2>
+<ul>
+    <li>Vulnerable package versions</li>
+    <li>Outdated dependencies</li>
+    <li>License conflicts</li>
+    <li>Transitive dependency risks</li>
+</ul>
+
+<h2 class="h4 mt-4">Sample tools</h2>
+<div class="table-responsive">
+    <table class="table table-striped align-middle">
+        <thead>
+            <tr>
+                <th scope="col">Tool</th>
+                <th scope="col">Details</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td><strong>Trivy</strong></td>
+                <td>Scans dependencies, containers, and infrastructure for known vulnerabilities and exposed secrets.</td>
+            </tr>
+            <tr>
+                <td><strong>Snyk</strong></td>
+                <td>Developer-focused dependency scanning with vulnerability fixes and automated upgrade recommendations.</td>
+            </tr>
+            <tr>
+                <td><strong>OWASP Dependency-Check</strong></td>
+                <td>Identifies open-source components with known vulnerabilities by matching dependencies to CVE databases.</td>
+            </tr>
+            <tr>
+                <td><strong>Dependabot</strong></td>
+                <td>Creates dependency update and security pull requests for supported package ecosystems.</td>
+            </tr>
+        </tbody>
+    </table>
+</div>
