@@ -1,3 +1,4 @@
+[![Board Status](https://dev.azure.com/abhjtaz/af82e7f6-1260-4e2e-8640-e60d6cba6cf5/ec3fd391-4c01-4688-a980-5cfb0d896f91/_apis/work/boardbadge/656748fa-5ba2-4d73-bd75-34be75c51d14)](https://dev.azure.com/abhjtaz/af82e7f6-1260-4e2e-8640-e60d6cba6cf5/_boards/board/t/ec3fd391-4c01-4688-a980-5cfb0d896f91/Microsoft.RequirementCategory)
 # Scanner Demo
 
 Scanner Demo is a small ASP.NET Core Razor Pages application that introduces three common application security testing approaches: SAST, SCA, and DAST. It provides overview pages with typical findings and examples of tools in each category.
